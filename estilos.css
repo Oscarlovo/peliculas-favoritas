@@ -17,10 +17,11 @@ h1{
     color:white;
     text-align:center;
     font-size:40px;
-    width:600px;
+    width:90%;
     margin:20px auto;
     padding:20px;
     border-radius:10px;
+    box-sizing: border-box;
 }
 section{
     background-color: white;
