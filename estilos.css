@@ -45,22 +45,60 @@ h2{
     height: 400px;
     object-fit: cover;
 }
-button{
-    display:block;
+.boton{
+    display:inline-block;
     background-color:#b30000;
     color:white;
-    margin:15px auto 0;
+    text-decoration:none;
+    margin-top:15px;
     padding:10px 20px;
-    border:none;
     border-radius:5px;
     font-size:16px;
     cursor:pointer;
 }
 
-button:hover{
+.boton:hover{
     background-color:#800000;
 }
 .calificacion{
     color:#e6a700;
     font-weight:bold;
+}
+footer{
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+}
+footer p{
+    margin: 5px;
+}
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    margin:20px;
+}
+nav a{
+    background-color:#222222;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:5px;
+}
+nav a:hover{
+    background-color:#b30000;
+}
+html{
+    scroll-behavior: smooth;
+}
+footer a{
+    color: gray;
+    text-decoration: none;
+}
+footer a:hover{
+    color: #ffcc00;
 }
